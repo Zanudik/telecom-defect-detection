@@ -1,0 +1,9 @@
+mAP50 = 0.4910
+mAP50-95 = 0.2454
+Mean IoU = 0.3942
+Macro-F1 (original) = 0.6901
+Macro-F1 (dark) = 0.6270
+Macro-F1 (bright) = 0.7139
+Macro-F1 (rotate) = 0.6351
+Macro-F1 (gray) = 0.7584
+Macro-F1 (photo) = 0.7401
